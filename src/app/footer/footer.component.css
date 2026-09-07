@@ -1,6 +1,7 @@
 footer {
-    width: 98%;
+    width: 99%;
     position: absolute;
+    bottom: 0;
     z-index: 100;
     display: flex;
     border-top-left-radius: 50px;
