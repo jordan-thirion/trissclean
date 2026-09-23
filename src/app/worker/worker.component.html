@@ -1,8 +1,8 @@
 <app-header [backgroundColor]="backgroundColor" [textColor]="textColor" [logo]="logo"></app-header>
 <div class="responsable" [ngStyle]="{ backgroundColor: textColor }">
-    <h1>Nos différents intervenants</h1>
+    <h2>Nos intervenants en Rhone-Alpes</h2>
     <div class="responsable-card">  
-        <img src="/img/imageTristan.jpg" class="responsable-image" />      
+        <img alt="Responsable TrissClean" src="/img/imageTristan.jpg" class="responsable-image" />      
         <div class="texte">            
             <h2>Tristan</h2>
             <p> En tant que fondateur de ce réseau d’indépendants, je mets à profit plus de 8 années d’expertise dans le nettoyage et le lavage de vitres pour garantir des prestations fiables et maîtrisées. <br>
@@ -19,7 +19,7 @@
         <button class="left" (click)="prev()"><img class="icon" src="/svg/arrow-left-solid-full.svg"></button>
         <div class="card">
             <div class="profile-header">
-                <img class="worker-image" src="/svg/user-solid-full.svg" alt="user">
+                <img class="worker-image" src="/svg/user-solid-full.svg" alt="intervenant nettoyage TrissClean">
                 <h4 class="worker-nom">{{worker[currentIndex].nom}}</h4>
             </div>
             <div class="profile-content">

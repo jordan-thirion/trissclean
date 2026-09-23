@@ -4,7 +4,7 @@
     display: flex;
     flex-direction: column;
 
-    h1{
+    h2{
         margin-top: 20vh;
         color: #152663;
         font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -304,7 +304,7 @@
 
 @media screen and (max-width: 500px) {
     .responsable{
-        h1{
+        h2{
             font-size: 5vh;
         }
     }
