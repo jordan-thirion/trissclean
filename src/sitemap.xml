@@ -2,19 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
     <url>
-        <loc>https://monsite.fr/</loc>
+        <loc>https://trissclean.com/</loc>
     </url>
 
     <url>
-        <loc>https://monsite.fr/a-propos</loc>
+        <loc>https://trissclean.com/worker</loc>
     </url>
 
     <url>
-        <loc>https://monsite.fr/contact</loc>
-    </url>
-
-    <url>
-        <loc>https://monsite.fr/services</loc>
+        <loc>https://trissclean.com/contact</loc>
     </url>
 
 </urlset>

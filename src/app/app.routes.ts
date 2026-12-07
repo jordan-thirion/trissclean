@@ -24,7 +24,7 @@ export const routes: Routes = [
             canonical: 'https://trissclean.com/worker',
         }
     },
-    { 
+    {
         path: 'contact', 
         component:  ContactComponent,
         data: {

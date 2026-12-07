@@ -42,7 +42,6 @@
         }
     }
     
-
     .btn-contact-home {
         position: relative;
         left: 75%;
@@ -122,7 +121,7 @@
             }
 
             .worker1{
-                top: 23vh
+                top: 33vh
             }
 
             .worker2{
@@ -131,11 +130,11 @@
 
             .worker3{
                 width: 10vw;
-                top: 18vh; left: 71vw;
+                top: 39vh; left: 71vw;
             }
 
             .worker4{
-                top: 18vh; left: 85vw;
+                top: 24vh; left: 85vw;
             }
 
             .btn-worker-home{
@@ -314,6 +313,20 @@
             padding: 1.5vh 1vw;
         }
     }
+
+    .presentation-section {
+        .content{
+            .texte {
+                width: 90%;
+                font-size: 2vh;
+                margin-bottom: 3vh;
+            }
+
+            .rightSide{
+                display: none;
+            }
+        }
+    }
 }
 
 @media screen and (max-width: 900px) {
@@ -340,57 +353,27 @@
         .btn-contact-home {
             font-size: 2.5vh;
             left: 70%;
+            top: 5%;
             padding: 1.5vh 1vw;
         }
     }
 
     .presentation-section {
+        .content{
+            .texte {
+                width: 90%;
+                font-size: 2vh;
+                margin-bottom: 3vh;
+            }
 
-    .content{
-        .texte {
-            width: 50%;
-            margin-bottom: 3vh;
-        }
+            img{
+                width: 20vw;
+            }
 
-        img{
-            width: 20vw;
-        }
-
-        .rightSide{
-            width: 50%;
-            float: right;
-        }
-
-        .worker1{
-            top: 15vh;
-        }
-
-        .worker2{
-            top: 30vh; left: 52vw;
-        }
-
-        .worker3{
-            top: 11vh; left: 75vw;
-        }
-
-        .worker4{
-            top: 35vh; left: 79vw;
-        }
-
-        .btn-worker-home{
-            top: 60vh; 
-            left: 65vw;
-            height: 4vh;
-            width: 27vw;
-            padding: 1vh 0vw;
-            font-size: 1.5vh;
-
-            .icon{
-                width: 3.9vh;
-                height: 3.9vh;              
+            .rightSide{
+                display: none;
             }
         }
-    }
     }
 
     .activites-section {
@@ -400,7 +383,7 @@
 
             .activity-card{
                 width: 80%;
-                margin-bottom: 5vh;
+                margin-bottom: 8vh;
 
                 h2{
                     font-size: 4.5vh;
@@ -441,6 +424,7 @@
         .btn-contact-home {
             font-size: 2.5vh;
             left: 65%;
+            top: 15%;
             padding: 1.5vh 1vw;
         }
     }
@@ -464,10 +448,10 @@
 
 @media screen and (max-width: 650px) {
     .accueil-section {
-        height: 80vh;
+        height: 90vh;
 
         .fondFlou{
-            height: 27vh;
+            height: 35vh;
             width: 65vw;
 
             h1{
@@ -485,6 +469,7 @@
             .btn-contact-home {
                 font-size: 2vh;
                 left: 60%;
+                top: 10%;
                 padding: 1.5vh 1vw;
             }
         }
@@ -510,7 +495,7 @@
 @media screen  and (max-width: 500px) {
     .accueil-section {
         .fondFlou{
-            height: 27vh;
+            height: 35vh;
             width: 75vw;
 
             h1{
@@ -534,24 +519,13 @@
     }
 }
 
-@media screen and (max-width: 450px) {
-    .accueil-section {
-        height: 80vh;
-
-        .btn-contact-home { /* fait n'importe quoi */
-            font-size: 20vh;
-            left: -10%;
-            padding: 1.5vh 1vw;
-        }
-    }   
-}
-
 @media screen and (max-width: 400px) {
     .accueil-section {
+        .fondFlou{
 
-        .btn-contact-home { /* fait n'importe quoi */
-            left: -10%;
-            padding: 1.5vh 1vw;
+            .btn-contact-home {
+                left: 45%;
+            }
         }
     }   
 }
